@@ -1,10 +1,12 @@
+import os
+
 import cayenne.client
 import time
 
 # Cayenne authentication info. This should be obtained from the Cayenne Dashboard.
-MQTT_USERNAME  = ""
-MQTT_PASSWORD  = ""
-MQTT_CLIENT_ID = ""
+MQTT_USERNAME = os.environ["MQTT_USERNAME"]
+MQTT_PASSWORD = os.environ["MQTT_PASSWORD"]
+MQTT_CLIENT_ID = os.environ["MQTT_CLIENT_ID"]
 
 # The callback for when a message is received from Cayenne.
 def on_message(message):
